@@ -1,7 +1,7 @@
 namespace embedded_freertos;
 
 import std;
-import .internal.core;
+import .internal.embedded_freertos_core;
 
 struct TaskNotify {
     pending: bool = false,
@@ -21,7 +21,7 @@ fn freertos_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn notify_task(t: TaskNotify&, action: i64, val: i64) -> NotifyResult {
-    if !core::action_valid(action) {
+    if !embedded_freertos_core::action_valid(action) {
         return NotifyResult { ok: false, rc: 1, value_after: t.value };
     }
     if action == 3 && t.pending {

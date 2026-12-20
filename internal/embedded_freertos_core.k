@@ -1,4 +1,4 @@
-namespace core;
+namespace embedded_freertos_core;
 
 import std;
 
