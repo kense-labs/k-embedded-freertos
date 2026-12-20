@@ -1,0 +1,8 @@
+{
+  "scope": "FreeRTOS 任务通知适配器，支持按位或（SetBits）、递增（Increment）与不覆盖写入（SetValueWithoutOverwrite）。",
+  "domain": "已有未决状态、操作模式 1..3 与通知值共 36 组 FreeRTOS 任务通知校验。",
+  "mutant": [
+    "    if action == 3 && t.pending {",
+    "    if action == 3 && !t.pending {"
+  ]
+}
