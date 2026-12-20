@@ -1,6 +1,6 @@
 # k-embedded-freertos
 
-K1152 · 实时内核适配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1152 · 实时内核适配 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 FreeRTOS 任务通知适配器，支持按位或（SetBits）、递增（Increment）与不覆盖写入（SetValueWithoutOverwrite）。
 
@@ -11,7 +11,7 @@ FreeRTOS 任务通知适配器，支持按位或（SetBits）、递增（Increme
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import embedded_freertos;`：
 
 ```sh
-k add kense-labs/k-embedded-freertos --version "^0.1.0"
+k add kense-labs/k-embedded-freertos --version "^0.1.1"
 k lock
 k audit
 ```
