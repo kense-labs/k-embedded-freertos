@@ -14,13 +14,13 @@ struct NotifyResult {
     value_after: i64  = 0,
 }
 
-fn freertos_diagnostic(rc: i64) -> const u8[:] {
+inline fn freertos_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid FreeRTOS notify action"; }
     return "task already has pending notification (overwrite denied)";
 }
 
-fn notify_task(t: TaskNotify&, action: i64, val: i64) -> NotifyResult {
+inline fn notify_task(t: TaskNotify&, action: i64, val: i64) -> NotifyResult {
     if !embedded_freertos_core::action_valid(action) {
         return NotifyResult { ok: false, rc: 1, value_after: t.value };
     }
