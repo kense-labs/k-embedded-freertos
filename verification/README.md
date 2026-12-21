@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `338f4c91e8d43be4a15d492bb514b10b4c8ac6cd`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `4f665af3c3b4ac469be510b3ee41761398e7cc58`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为FreeRTOS 任务通知适配器，支持按位或（SetBits）、递增（Increment）与不覆盖写入（SetValueWithoutOverwrite）。
 - [独立判据及枚举](model.k) 生成 20 个观察值，期望为真的有 10 个，为假的有 10 个。
 - 输入边界为已有未决状态、操作模式 1..3 与通知值共 36 组 FreeRTOS 任务通知校验。
